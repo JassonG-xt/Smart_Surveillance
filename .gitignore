@@ -33,3 +33,4 @@ data/logs/
 .DS_Store
 Thumbs.db
 .codex
+.learnings/
