@@ -1,0 +1,32 @@
+.app-header {
+  background: #001529;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.app-controls {
+  display: flex;
+  align-items: center;
+}
+
+.app-sider {
+  background: #f5f7fa;
+  padding: 16px;
+}
+
+.app-card {
+  margin-bottom: 16px;
+}
+
+.app-content {
+  padding: 24px;
+}

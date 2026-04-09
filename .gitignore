@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment / secrets
+.env
+.env.*
+backend/.env
+frontend/.env.local
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/build/
+
+# Logs / runtime
+*.log
+backend/*.out
+backend/*.err
+runs/
+
+# Data / large local assets
+data/videos/
+data/logs/
+*.mp4
+*.avi
+*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.codex

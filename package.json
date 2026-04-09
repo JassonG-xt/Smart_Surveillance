@@ -1,0 +1,15 @@
+{
+  "name": "smart_surveillance_system",
+  "version": "1.0.0",
+  "description": "一个基于 YOLOv8、FastAPI 与 React 构建的端到端视频监控原型。项目提供实时推理后端与仪表盘式前端，用于展示检测结果、统计信息以及异常告警。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@openai/codex": "^0.56.0"
+  }
+}
